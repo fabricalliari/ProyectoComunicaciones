@@ -2,8 +2,8 @@
 
 ## Integrantes
 
-- Gonzalo Ruiz
-- Fabrizzio Calliari
+- Gonzalo Ruiz :60467
+- Fabrizzio Calliari :60233
 
 ## Trabajo final integrador
 
