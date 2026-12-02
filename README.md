@@ -1,5 +1,14 @@
 # ProyectoComunicaciones
 
+## Integrantes
+
+- Gonzalo Ruiz
+- Fabrizzio Calliari
+
+## Trabajo final integrador
+
+Informe de Comunicaciones de Datos, comisión 3K3. Disponible en [PDF](docs/SonicDrop_TFI_Comunicaciones_3K3.pdf) y [Word](docs/SonicDrop_TFI_Comunicaciones_3K3.docx).
+
 ## Rama experimental: altas frecuencias
 
 Esta rama agrega una [central de comunicación inspirada en droides](docs/ALTA-FRECUENCIA.md) para mensajes cortos: C-3PO (1.200/2.200 Hz) y R2-D2 (18.500/19.500 Hz), con FSK binaria, filtro pasabanda, Goertzel y CRC. El inicio permite elegir ambos canales; el acceso de imágenes y textos del protocolo original se conserva en `clasico.html`. La compatibilidad acústica se medirá entre teléfonos; no se garantiza que los tonos altos sean inaudibles para todas las personas.
